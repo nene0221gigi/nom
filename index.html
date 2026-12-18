@@ -1,412 +1,262 @@
 <!DOCTYPE html>
 <html lang="mn">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Номын Тэмдэг — Ном уншиж, үнэлж, солилцох club</title>
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f5f1">
+  <meta name="description" content="Ном уншиж, үнэлж, тэмдэглэл хөтлөн, бусадтай солилцох уншигчдын клуб.">
+  <title>Номын Тэмдэг — Ном уншиж, үнэлж, солилцох клуб</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Noto+Serif:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-  <header>
-    <div class="container nav-wrap">
-      <a href="#home" class="brand">
-        <span class="brand-badge">Н</span>
-        <span>Номын Тэмдэг</span>
-      </a>
-
-      <nav>
-        <a href="#home">Нүүр</a>
-        <a href="#books">Номнууд</a>
-        <a href="#services">Үйлчилгээ</a>
-        <a href="#contact">Холбоо барих</a>
-      </nav>
-
-      <div class="nav-actions">
-        <a href="tel:9765550123" class="phone-link">(976) 555-0123</a>
-        <a href="#contact" class="btn btn-primary">Бүртгүүлэх</a>
-      </div>
-    </div>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">Н</span><span>Номын Тэмдэг</span></a>
+    <nav class="main-nav" aria-label="Үндсэн цэс">
+      <a href="#home">Нүүр</a>
+      <a href="#featured-books">Номнууд</a>
+      <a href="#services">Үйлчилгээ</a>
+      <a href="#contact">Холбоо барих</a>
+    </nav>
+    <a class="primary-btn nav-cta" href="#contact">Бүртгүүлэх</a>
   </header>
 
   <main>
-    <!-- Hero -->
-    <section id="home" class="hero">
-      <div class="container">
-        <div class="hero-box">
-          <div class="hero-content">
-            <span class="pill">Улаанбаатар хотын номын булан</span>
-            <h1>Ном уншиж, үнэлж, солилцох club</h1>
-            <p>
-              Номын Тэмдэг бол уншигчид, зохиолчдын нэгдэх дулаан орчин: номын клуб, үнэлгээ, сэтгэгдэл, өдөр бүрийн номын онцлог.
-            </p>
-            <div class="hero-btns">
-              <a href="#contact" class="btn btn-light">Номын клубт нэгдэх</a>
-              <a href="#books" class="btn btn-primary">Ном солилцох</a>
-            </div>
-          </div>
+    <section class="hero section" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">НОМЫН ТЭМДЭГ · УНШИГЧДЫН КЛУБ</p>
+        <h1>Ном уншиж,<br>үнэлж, солилцох клуб</h1>
+        <p class="intro">Уншсан номынхоо тухай тэмдэглэж, дуртай бүтээлээ бусадтай хуваалцаарай. Шинэ ертөнц бүр нэг хуудсаас эхэлнэ.</p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="#contact">Клубт нэгдэх</a>
+          <a class="hero-secondary-btn" href="#featured-books">Номын тавиур үзэх <span aria-hidden="true">→</span></a>
         </div>
+      </div>
+      <div class="stats">
+        <div><span class="eyebrow">УНШСАН НОМ</span><strong id="readCount">0</strong><small>/ <span id="goalSmall">24</span> зорилт</small></div>
+        <div><span class="eyebrow">УНШСАН ХУУДАС</span><strong id="pageCount">0</strong></div>
+        <div><span class="eyebrow">ДУНДАЖ ҮНЭЛГЭЭ</span><strong id="averageRating">—</strong><small>★</small></div>
+        <div><span class="eyebrow">ТЭМДЭГЛЭЛ БА ЭШЛЭЛ</span><strong id="noteCount">0</strong><small> бичвэр</small></div>
       </div>
     </section>
 
-    <!-- Wimpy Kid Shelf -->
-    <section id="books">
-      <div class="container">
-        <div class="dots">•••</div>
-        <h2 class="section-title">Wimpy Kid номын тавиур</h2>
-        <p class="section-sub">Нүүр зураг, товч тайлбар, уншигчдын үнэлгээтэйгээр нэг дор</p>
-
-        <div class="books-grid">
-          <article class="book-card">
-            <div>
-              <img class="book-cover" src="https://covers.openlibrary.org/b/isbn/9780143303831-L.jpg" alt="Diary of a Wimpy Kid" />
-              <div class="book-title-mn">Өдрийн тэмдэглэл</div>
-              <div class="book-title-en">DIARY OF A WIMPY KID</div>
-              <div class="rating-row">★★★★★ <span>4.8</span></div>
-              <p class="book-desc" style="margin-top: 8px;">
-                Дунд сургуульд орсон Грег Хэффли ангийнхан, багш, гэр бүлийнхнийхээ тухай өдрийн тэмдэглэл хөтөлж эхэлнэ. Найз Роулитайгаа хамт сургуулийн дүрмийг тойрч гарах гэсэн оролдлого бүр инээдмийн түүх болно.
-              </p>
-            </div>
-            <span class="book-meta">2007 · 1-р дэвтэр</span>
-          </article>
-
-          <article class="book-card">
-            <div>
-              <img class="book-cover" src="https://covers.openlibrary.org/b/isbn/9780143304562-L.jpg" alt="Rodrick Rules" />
-              <div class="book-title-mn">Родрикийн дүрэм</div>
-              <div class="book-title-en">RODRICK RULES</div>
-              <div class="rating-row">★★★★★ <span>4.6</span></div>
-              <p class="book-desc" style="margin-top: 8px;">
-                Том ах Родрик хөгжмийн хамтлагийнхаа дүрмээр гэрийг эзэмдэж, ах дүү хоёрын хооронд инээдтэй өрсөлдөөн эхэлнэ. Грег ахыгаа «ухаандаа» оруулах арга хайна.
-              </p>
-            </div>
-            <span class="book-meta">2008 · 2-р дэвтэр</span>
-          </article>
-
-          <article class="book-card">
-            <div>
-              <img class="book-cover" src="https://covers.openlibrary.org/b/isbn/9780143304951-L.jpg" alt="The Last Straw" />
-              <div class="book-title-mn">Хамгийн сүүлийн сүрэл</div>
-              <div class="book-title-en">THE LAST STRAW</div>
-              <div class="rating-row">★★★★★ <span>4.5</span></div>
-              <p class="book-desc" style="margin-top: 8px;">
-                Эцэг нь Грегээс жинхэнэ эр хүн гаргахыг хүсэж, гэрийн ажил, спортын дугуйлан, цэргийн хэв маягийн дасгалуудыг тулгана. Грег зугтах аргаа хайж эхлэнэ.
-              </p>
-            </div>
-            <span class="book-meta">2009 · 3-р дэвтэр</span>
-          </article>
-
-          <article class="book-card">
-            <div>
-              <img class="book-cover" src="https://covers.openlibrary.org/b/isbn/9780143305002-L.jpg" alt="Dog Days" />
-              <div class="book-title-mn">Нохойн өдрүүд</div>
-              <div class="book-title-en">DOG DAYS</div>
-              <div class="rating-row">★★★★☆ <span>4.3</span></div>
-              <p class="book-desc" style="margin-top: 8px;">
-                Зун амралтаар гэр бүлээрээ аялж, халуун нар, усан сан, хөршийн хүүхдүүдтэй болсон адал явдал. Грег амралтаа өөрийнхөөрөө өнгөрүүлэх гэж хичнээ.
-              </p>
-            </div>
-            <span class="book-meta">2009 · 4-р дэвтэр</span>
-          </article>
-
-          <article class="book-card">
-            <div>
-              <img class="book-cover" src="https://covers.openlibrary.org/b/isbn/9780143305620-L.jpg" alt="The Ugly Truth" />
-              <div class="book-title-mn">Муухай үнэн</div>
-              <div class="book-title-en">THE UGLY TRUTH</div>
-              <div class="rating-row">★★★★★ <span>4.5</span></div>
-              <p class="book-desc" style="margin-top: 8px;">
-                Өсвөр насны өөрчлөлт, хариуцлага, найз нөхдийн харилцааны тухай Грегийн хамгийн «муухай» үнэн. Роулитай болсон найрамдал ч өөрчлөгдөж эхлэнэ.
-              </p>
-            </div>
-            <span class="book-meta">2010 · 5-р дэвтэр</span>
-          </article>
-
-          <article class="book-card">
-            <div>
-              <img class="book-cover" src="https://covers.openlibrary.org/b/isbn/9781419702235-L.jpg" alt="Cabin Fever" />
-              <div class="book-title-mn">Гэрийн хорио</div>
-              <div class="book-title-en">CABIN FEVER</div>
-              <div class="rating-row">★★★★☆ <span>4.4</span></div>
-              <p class="book-desc" style="margin-top: 8px;">
-                Гадаа өтгөн цас орж, гэр бүл бүгдээрээ гэртээ хоригдоно. Грег дүүгээ харж, уйтгартай өдрүүдийг даван туулахын зэрэгцээ сургуулиасаа хариу авах гэж байна.
-              </p>
-            </div>
-            <span class="book-meta">2011 · 6-р дэвтэр</span>
-          </article>
-
-          <article class="book-card">
-            <div>
-              <img class="book-cover" src="https://covers.openlibrary.org/b/isbn/9781419705847-L.jpg" alt="The Third Wheel" />
-              <div class="book-title-mn">Гурав дахь дугуй</div>
-              <div class="book-title-en">THE THIRD WHEEL</div>
-              <div class="rating-row">★★★★☆ <span>4.2</span></div>
-              <p class="book-desc" style="margin-top: 8px;">
-                Сургуулийн бүжгийн үдэшлэгт хос хайх Грегийн оролдлого бүтэлгүйтэж, найз Роули түүнд тусална. Гэхдээ найз нь гурав дахь дугуй болох вий гэсэн айдас түүнийг зовооно.
-              </p>
-            </div>
-            <span class="book-meta">2012 · 7-р дэвтэр</span>
-          </article>
-
-          <article class="book-card">
-            <div>
-              <img class="book-cover" src="https://covers.openlibrary.org/b/isbn/9781419711329-L.jpg" alt="Hard Luck" />
-              <div class="book-title-mn">Азгүй байдал</div>
-              <div class="book-title-en">HARD LUCK</div>
-              <div class="rating-row">★★★★☆ <span>4.1</span></div>
-              <p class="book-desc" style="margin-top: 8px;">
-                Аз амжилт нь Грегийг орхиж, найз нөхөд нь түүнээс холдож эхлэнэ. Тэр азын бөмбөг, тооноос өөр аргагүй болж, бүх зүйлийг өөрчлөхийг оролдоно.
-              </p>
-            </div>
-            <span class="book-meta">2013 · 8-р дэвтэр</span>
-          </article>
+    <section class="featured-section" id="featured-books">
+      <div class="featured-heading">
+        <div>
+          <p class="eyebrow">УНШИГЧДЫН СОНГОЛТ</p>
+          <h2>Энэ долоо хоногийн тавиур</h2>
+          <p>Wimpy Kid-ийн найман номыг хавтас, тайлбарын хамт үзээрэй.</p>
         </div>
+        <div class="carousel-controls">
+          <button type="button" class="carousel-arrow" id="booksPrev" aria-label="Өмнөх номууд" aria-controls="featuredBookTrack">‹</button>
+          <button type="button" class="carousel-arrow" id="booksNext" aria-label="Дараагийн номууд" aria-controls="featuredBookTrack">›</button>
+        </div>
+      </div>
+      <div class="featured-book-track" id="featuredBookTrack" aria-label="Номын санал">
+        <article class="featured-book-card">
+          <span class="book-number">№1</span><img class="art-cover" src="assets/book-covers/diary-of-a-wimpy-kid.jpg" alt="Diary of a Wimpy Kid номын хавтас" decoding="async">
+          <h3>Diary of a Wimpy Kid</h3><div class="featured-rating" aria-label="5-аас 4.9 од">★★★★★ <span>4.9</span></div>
+          <p>Грег Хеффли дунд сургуулийн амьдралаа өдрийн тэмдэглэлдээ бичнэ.</p><small>2007 · 1-р дэвтэр</small>
+        </article>
+        <article class="featured-book-card">
+          <span class="book-number">№2</span><img class="art-cover" src="assets/book-covers/rodrick-rules.jpg" alt="Diary of a Wimpy Kid: Rodrick Rules номын хавтас" decoding="async">
+          <h3>Rodrick Rules</h3><div class="featured-rating" aria-label="5-аас 4.8 од">★★★★★ <span>4.8</span></div>
+          <p>Грег ах Родрикийнхаа нууцыг хадгалах гэж хичээнэ.</p><small>2008 · 2-р дэвтэр</small>
+        </article>
+        <article class="featured-book-card">
+          <span class="book-number">№3</span><img class="art-cover" src="assets/book-covers/the-last-straw.jpg" alt="Diary of a Wimpy Kid: The Last Straw номын хавтас" decoding="async">
+          <h3>The Last Straw</h3><div class="featured-rating" aria-label="5-аас 4.7 од">★★★★★ <span>4.7</span></div>
+          <p>Грегийн аав түүнийг өөрчлөхөөр шийдэхэд хөгжилтэй явдлууд эхэлнэ.</p><small>2009 · 3-р дэвтэр</small>
+        </article>
+        <article class="featured-book-card">
+          <span class="book-number">№4</span><img class="art-cover" src="assets/book-covers/dog-days.jpg" alt="Diary of a Wimpy Kid: Dog Days номын хавтас" decoding="async">
+          <h3>Dog Days</h3><div class="featured-rating" aria-label="5-аас 4.9 од">★★★★★ <span>4.9</span></div>
+          <p>Зуны амралтаа гэртээ өнгөрөөх гэсэн Грегийн төлөвлөгөө.</p><small>2009 · 4-р дэвтэр</small>
+        </article>
+        <article class="featured-book-card">
+          <span class="book-number">№5</span><img class="art-cover" src="assets/book-covers/the-ugly-truth.jpg" alt="Diary of a Wimpy Kid: The Ugly Truth номын хавтас" decoding="async">
+          <h3>The Ugly Truth</h3><div class="featured-rating" aria-label="5-аас 4.6 од">★★★★★ <span>4.6</span></div>
+          <p>Өсөж том болох, нөхөрлөл, сургуулийн тухай Грегийн түүх.</p><small>2010 · 5-р дэвтэр</small>
+        </article>
+        <article class="featured-book-card">
+          <span class="book-number">№6</span><img class="art-cover" src="assets/book-covers/cabin-fever.jpg" alt="Diary of a Wimpy Kid: Cabin Fever номын хавтас" decoding="async">
+          <h3>Cabin Fever</h3><div class="featured-rating" aria-label="5-аас 4.8 од">★★★★★ <span>4.8</span></div>
+          <p>Өвлийн цасан шуурга Грегийг гэрт нь түгжиж, асуудал дагуулна.</p><small>2011 · 6-р дэвтэр</small>
+        </article>
+        <article class="featured-book-card">
+          <span class="book-number">№7</span><img class="art-cover" src="assets/book-covers/the-third-wheel.jpg" alt="Diary of a Wimpy Kid: The Third Wheel номын хавтас" decoding="async">
+          <h3>The Third Wheel</h3><div class="featured-rating" aria-label="5-аас 4.7 од">★★★★★ <span>4.7</span></div>
+          <p>Сургуулийн бүжигт хосоо олох гэж Грег янз бүрийн арга сэднэ.</p><small>2012 · 7-р дэвтэр</small>
+        </article>
+        <article class="featured-book-card">
+          <span class="book-number">№8</span><img class="art-cover" src="assets/book-covers/hard-luck.jpg" alt="Diary of a Wimpy Kid: Hard Luck номын хавтас" decoding="async">
+          <h3>Hard Luck</h3><div class="featured-rating" aria-label="5-аас 4.9 од">★★★★★ <span>4.9</span></div>
+          <p>Найзтайгаа муудсан Грег өдөр тутмын сонголтоо азын хүрдээр шийдэнэ.</p><small>2013 · 8-р дэвтэр</small>
+        </article>
+      </div>
+      <p class="cover-credit">Номын хавтасны зураг: <a href="https://openlibrary.org/subjects/diary_of_a_wimpy_kid" target="_blank" rel="noopener noreferrer">Open Library</a>.</p>
+      <a class="text-link" href="#library">Өөрийн номын сан руу <span aria-hidden="true">→</span></a>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="section-heading">
+        <p class="eyebrow">ХАМТДАА УНШИХЫН УТГА</p>
+        <h2>Номтой нөхөрлөхөд хэрэгтэй бүх зүйл</h2>
+        <p class="intro compact">Уншлагын аяллаа тэмдэглэж, бусадтай хуваалцахад тань бид тусална.</p>
+      </div>
+      <div class="services-grid">
+        <article class="service-card"><span class="service-icon" aria-hidden="true">♧</span><h3>Номын клуб</h3><p>Сонирхол нэгт уншигчидтайгаа уулзаж, шинэ номын тухай ярилцаарай.</p></article>
+        <article class="service-card"><span class="service-icon" aria-hidden="true">★</span><h3>Номын үнэлгээ</h3><p>Уншсан ном бүрдээ од өгч, өөрийн үнэлгээний тавиурыг үүсгээрэй.</p></article>
+        <article class="service-card"><span class="service-icon" aria-hidden="true">“</span><h3>Сэтгэгдэл, шүүмж</h3><p>Дуртай эшлэл, төрсөн бодлоо номын тэмдэглэлдээ хадгалаарай.</p></article>
+        <article class="service-card"><span class="service-icon" aria-hidden="true">⇄</span><h3>Ном солилцох</h3><p>Дахин уншихгүй номоо бусад уншигчтай солилцож, шинэ ном олоорой.</p></article>
+        <article class="service-card"><span class="service-icon" aria-hidden="true">☼</span><h3>Өдөр бүрийн ном</h3><p>Өдөр бүр унших жижиг дадал бий болгож, зорилгоо ахиулаарай.</p></article>
+        <article class="service-card"><span class="service-icon" aria-hidden="true">⌕</span><h3>Хувийн зөвлөмж</h3><p>Өөрийн сонирхолд нийцэх дараагийн номын санааг хамтдаа олоорой.</p></article>
       </div>
     </section>
 
-    <!-- Services -->
-    <section id="services">
-      <div class="container">
-        <div class="dots">•••</div>
-        <h2 class="section-title">Бидний үйлчилгээнүүд</h2>
-        <p class="section-sub">Номонд хайртай хүмүүст зориулсан тав тухтай боломжууд</p>
-
-        <div class="services-grid">
-          <div class="service-card">
-            <div class="icon-box">📚</div>
-            <h3>Номын клуб</h3>
-            <p>Сар бүр нэг номыг хамт уншиж, уулзалтаар санал бодлоо солилцоно.</p>
-          </div>
-          <div class="service-card">
-            <div class="icon-box">⭐</div>
-            <h3>Номын үнэлгээ</h3>
-            <p>Уншсан номдоо одоор үнэлгээ өгч, бусдад чиглэл болгоно.</p>
-          </div>
-          <div class="service-card">
-            <div class="icon-box">✍️</div>
-            <h3>Сэтгэгдэл, шүүмж</h3>
-            <p>Уншигчдын шүүмж, зохиолчдын тайлбарыг нэг дор цуглуулна.</p>
-          </div>
-          <div class="service-card">
-            <div class="icon-box">🔄</div>
-            <h3>Ном солилцох</h3>
-            <p>Уншиж дууссан номоо сольж, шинэ номтой болох боломж.</p>
-          </div>
-          <div class="service-card">
-            <div class="icon-box">☀️</div>
-            <h3>Өдөр бүрийн ном</h3>
-            <p>Өдөр бүр шинэ номын онцлогийг танилцуулж, санал болгоно.</p>
-          </div>
-          <div class="service-card">
-            <div class="icon-box">💬</div>
-            <h3>Хувийн зөвлөмж</h3>
-            <p>Өөрийн амт, сонирхолд тааруулан ном санал болгоно.</p>
-          </div>
-        </div>
+    <section class="features-section" id="features">
+      <div class="feature-row">
+        <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=1000&q=85" alt="Ширээн дээр дэлгээстэй ном">
+        <div><p class="eyebrow">ТАНЫ НОМЫН ТЭМДЭГЛЭЛ</p><h2>Уншсан бүхэн дурсамж болон үлдэнэ</h2><p>Номын сангаа өөрийнхөөрөө бүрдүүлж, уншсан бүтээл бүрийнхээ тухай тэмдэглэл хөтлөөрэй.</p><ul><li>Номын мэдээлэл, хавтас нэмэх</li><li>Үнэлгээ болон сэтгэгдлээ хадгалах</li><li>Уншсан ном, хуудсаа нэг дор харах</li></ul><a class="text-link" href="#library">Номын сангаа нээх →</a></div>
+      </div>
+      <div class="feature-row reverse">
+        <img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=1000&q=85" alt="Ном уншиж буй хүн">
+        <div><p class="eyebrow">УНШИХ ДАДАЛ</p><h2>Зорилгоо алхам алхмаар биелүүл</h2><p>Жилийн зорилгоо өөрт тохируулан тавьж, ахицаа урамтайгаар хянаарай.</p><ul><li>Жилийн унших номын зорилт тохируулах</li><li>Явцаа ойлгомжтой харах</li><li>Уншсан хуудасны тоогоо хянах</li></ul><a class="text-link" href="#goals">Зорилгоо тохируулах →</a></div>
+      </div>
+      <div class="feature-row">
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1000&q=85" alt="Номын тавиур">
+        <div><p class="eyebrow">УНШИГЧДЫН НӨХӨРЛӨЛ</p><h2>Номын тухай яриа өрнүүл</h2><p>Уншсан номоо бусадтай хуваалцаж, солилцооны жагсаалтаа найзууддаа илгээгээрэй.</p><ul><li>Солилцох номоо тэмдэглэх</li><li>Холбоо барих мэдээллээ жагсаалтдаа оруулах</li><li>Сонирхолтой номын зөвлөмж авах</li></ul><a class="text-link" href="#exchange">Солилцооны хэсэг рүү →</a></div>
       </div>
     </section>
 
-    <!-- Daily Feature -->
-    <section>
-      <div class="container">
-        <div class="dots">•••</div>
-        <h2 class="section-title">Номын Тэмдэг дээр юу хийж болох вэ</h2>
-        <p class="section-sub">Ном унших нь ганцаардлын асуудал биш — хамтдаа уншъя</p>
+    <section class="reviews-section" id="reviews">
+      <div class="review-score">
+        <div><p class="eyebrow">УНШИГЧДЫН ҮНЭЛГЭЭ</p><strong>4.8</strong><span class="score-stars" aria-label="5 од">★★★★★</span><small>640+ үнэлгээ</small></div>
+        <div class="review-score-copy"><h2>Ном уншихад хамт олон хэрэгтэй</h2><p>Номын тэмдэглэл, клубын уншлагын талаарх уншигчдын сэтгэгдэл.</p></div>
+      </div>
+      <div class="reviews-grid">
+        <article class="review-card"><span class="quote-mark" aria-hidden="true">“</span><p>Уншсан номоо ингэж эмхэлж, сэтгэгдлээ хадгалдаг болсон нь их таалагддаг.</p><div class="review-person"><span class="avatar">А</span><div><b>Ану</b><small>Клубын уншигч</small></div></div></article>
+        <article class="review-card"><span class="quote-mark" aria-hidden="true">“</span><p>Унших зорилго маань нүдэнд харагдахаар урамтай байдаг. Тэмдэглэл ч амархан.</p><div class="review-person"><span class="avatar avatar-alt">Б</span><div><b>Билгүүн</b><small>Клубын уншигч</small></div></div></article>
+        <article class="review-card"><span class="quote-mark" aria-hidden="true">“</span><p>Номын солилцооноос олон сайхан бүтээлтэй танилцсан. Яг л жижигхэн нийгэмлэг.</p><div class="review-person"><span class="avatar avatar-third">Н</span><div><b>Номин</b><small>Клубын уншигч</small></div></div></article>
+        <article class="review-card"><span class="quote-mark" aria-hidden="true">“</span><p>Дуртай эшлэлүүдээ нэг дор хадгалж, дараа нь эргэж унших сайхан санагддаг.</p><div class="review-person"><span class="avatar avatar-fourth">Т</span><div><b>Тэмүүлэн</b><small>Клубын уншигч</small></div></div></article>
+      </div>
+      <p class="review-note">Жишээ загварын уншигчдын сэтгэгдэл</p>
+    </section>
 
-        <div class="daily-box">
-          <div>
-            <div class="dots">•••</div>
-            <h3 class="section-title" style="font-size: 28px;">Өдөр бүрийн номын онцлог</h3>
-            <p class="section-sub" style="margin-bottom: 12px;">
-              Өдөр бүр нэг номыг онцлон танилцуулж, уншигчдад санал болгоно. Шинэ номоо нээхээр өдөр бүр ирээрэй.
-            </p>
-            <ul class="checklist">
-              <li>Өдөр тутмын онцлог</li>
-              <li>Номын санал</li>
-              <li>Унших урам</li>
-            </ul>
-          </div>
+    <section class="contact-section" id="contact">
+      <div class="contact-heading">
+        <p class="eyebrow">НЭГДЭХЭД АМАРХАН</p>
+        <h2>Номын тэмдэгт нэгдээрэй</h2>
+        <p>Унших дуртай хүн бүрт манай үүд нээлттэй.</p>
+      </div>
+      <form class="contact-form" id="joinForm">
+        <button class="contact-callout" id="phoneShortcut" type="button"><span aria-hidden="true">☎</span><span>Утасны дугаараа үлдээх</span></button>
+        <div class="form-row">
+          <label>Нэр<input name="name" autocomplete="name" required placeholder="Таны нэр"></label>
+          <label>Имэйл<input name="email" type="email" autocomplete="email" required placeholder="name@example.com"></label>
+        </div>
+        <div class="form-row">
+          <label>Утас<input name="phone" type="tel" autocomplete="tel" placeholder="Утасны дугаар"></label>
+          <label>Сонирхож буй сэдэв<select name="topic" required><option value="">Сонгоно уу</option><option>Номын клуб</option><option>Ном солилцоо</option><option>Уншлагын тэмдэглэл</option><option>Бусад</option></select></label>
+        </div>
+        <label>Хүсэлт / санал<textarea name="message" rows="4" placeholder="Бидэнд хэлэх зүйлээ бичээрэй..."></textarea></label>
+        <button class="primary-btn form-submit" type="submit">Бүртгүүлэх <span aria-hidden="true">→</span></button>
+        <p class="form-status" id="joinFormStatus" role="status" aria-live="polite"></p>
+        <small class="form-note">Энэ жишээ маягт мэдээллийг серверт илгээхгүй.</small>
+      </form>
+    </section>
 
-          <div class="daily-visual">
-            <div class="daily-num">04</div>
-            <div class="daily-sun" aria-hidden="true"></div>
-            <div style="font-size: 13px; opacity: 0.85;">Өдөр тутмын онцлог ном</div>
-          </div>
+    <section class="section" id="library">
+      <p class="eyebrow">01. ХУВИЙН НОМЫН САН</p>
+      <h2>Виртуал номын тавиур</h2>
+      <p class="intro compact">Номоо бүртгэж, унших явцаа удирдаарай.</p>
+      <div class="library-tools">
+        <input id="searchInput" type="search" placeholder="⌕  Ном, зохиолч хайх...">
+        <div class="filter-row" id="filters">
+          <button class="filter active" data-filter="all">Бүгд</button>
+          <button class="filter" data-filter="finished">Дууссан</button>
+          <button class="filter" data-filter="reading">Уншиж буй</button>
+          <button class="filter" data-filter="want">Унших</button>
+        </div>
+        <button class="primary-btn" id="addBookTop">＋ Ном нэмэх</button>
+      </div>
+      <div class="book-grid" id="bookGrid"></div>
+      <p class="empty-message" id="emptyMessage">Одоогоор ном алга байна. “Ном нэмэх” товчоор анхны номоо нэмээрэй.</p>
+    </section>
+
+    <section class="section" id="journal">
+      <p class="eyebrow">02. УНШЛАГЫН ТЭМДЭГЛЭЛ</p>
+      <h2>Номын тэмдэглэлийн дэвтэр</h2>
+      <p class="intro compact">Тавиураас номоо сонгоод одтой үнэлгээ өгөх, дуртай эшлэлээ бичих, уншилтын сэтгэгдэл болон эргэцүүллээ тэмдэглэх боломжтой.</p>
+      <div class="journal-card">
+        <label for="journalBook">Ном сонгох</label>
+        <select id="journalBook"><option value="">Ном сонгоно уу</option></select>
+        <label for="journalTitle">Гарчиг</label>
+        <input id="journalTitle" placeholder="Жишээ нь: 4-р бүлгийн тухай">
+        <label for="journalMood">Сэтгэл хөдлөл (заавал биш)</label>
+        <input id="journalMood" placeholder="Жишээ нь: Гайхшрал, баяр баясгалан">
+        <label for="journalText">Тэмдэглэл</label>
+        <textarea id="journalText" rows="5" placeholder="Уншиж байх явцад төрсөн бодол, асуулт, дүрүүдийн талаар эргэцүүллээ бичээрэй..."></textarea>
+        <button class="primary-btn" id="saveNote">Тэмдэглэл хадгалах</button>
+      </div>
+      <div id="notesList" class="notes-list"></div>
+    </section>
+
+    <section class="section goals-section" id="goals">
+      <p class="eyebrow">03. ЗОРИЛГО БА САР БҮРИЙН УНШЛАГА</p>
+      <h2>Зорилго ба сар бүрийн уншлага</h2>
+      <div class="goal-card">
+        <div class="goal-heading">
+          <div><span class="eyebrow">2026 ОНЫ ЗОРИЛТ</span><h3>Жилийн уншилтын зорилго</h3></div>
+          <button class="secondary-btn" id="editGoal">✎ Зорилт засах</button>
+        </div>
+        <div class="progress-line">
+          <div><span>Уншиж дуусгасан ном</span><b id="goalProgressText">0 / 24 ном (0%)</b></div>
+          <div class="progress"><span id="bookProgress"></span></div>
+          <p id="goalHint">Эхний номоо нэмээд уншлагын зорилгоо эхлүүлээрэй.</p>
+        </div>
+        <div class="progress-line">
+          <div><span>Нийт уншсан хуудас</span><b id="pageProgressText">0 хуудас</b></div>
         </div>
       </div>
     </section>
-
-    <!-- Reviews -->
-    <section>
-      <div class="container">
-        <div class="dots">•••</div>
-        <h2 class="section-title">Уншигчдын сэтгэгдэл</h2>
-
-        <div class="reviews-wrap" style="margin-top: 24px;">
-          <div class="score-card">
-            <div class="score-big">4.8</div>
-            <div style="color: #ffd166; font-size: 18px; margin: 6px 0;">★★★★★</div>
-            <div style="opacity: 0.9; font-size: 14px;">640+ үнэлгээ</div>
-          </div>
-
-          <div class="reviews-grid">
-            <div class="review-card">
-              <div>
-                <div class="quote-mark">”</div>
-                <p>Номын клубын хэлэлцүүлэг бүр шинэ ном руу хөтөлдөг. Гэртээ хүрч ирэх мэт уужим орчин.</p>
-              </div>
-              <div class="reviewer">
-                <span class="avatar">Б</span>
-                <div>
-                  <strong>Батбаяр</strong>
-                  <div style="color: var(--muted);">Уншигч, Улаанбаатар</div>
-                </div>
-              </div>
-            </div>
-
-            <div class="review-card">
-              <div>
-                <div class="quote-mark">”</div>
-                <p>Номоо сольж, шинэ зохиолчидтой танилцах хамгийн сайхан газар. Өдрийн онцлох номыг чимээгүй хүлээдэг боллоо.</p>
-              </div>
-              <div class="reviewer">
-                <span class="avatar">С</span>
-                <div>
-                  <strong>Сарангэрэл</strong>
-                  <div style="color: var(--muted);">Номын клубын гишүүн</div>
-                </div>
-              </div>
-            </div>
-
-            <div class="review-card">
-              <div>
-                <div class="quote-mark">”</div>
-                <p>Ажилтнуудын зөвлөгөө үнэхээр зөв таардаг. Үнэлгээ, сэтгэгдэл нь сонголт хийхэд тусалдаг.</p>
-              </div>
-              <div class="reviewer">
-                <span class="avatar">А</span>
-                <div>
-                  <strong>Ажилтнуудын зөвлөгөө</strong>
-                  <div style="color: var(--muted);">Уншигчийн сэтгэгдэл</div>
-                </div>
-              </div>
-            </div>
-
-            <div class="review-card">
-              <div>
-                <div class="quote-mark">”</div>
-                <p>Хуучин номоо дамжуулж, шинэ номтой болох боломж надад их таалагдсан.</p>
-              </div>
-              <div class="reviewer">
-                <span class="avatar">Н</span>
-                <div>
-                  <strong>Ном солилцоо</strong>
-                  <div style="color: var(--muted);">Клубын уншигч</div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- FAQ -->
-    <section>
-      <div class="container">
-        <div class="faq-layout">
-          <div>
-            <div class="dots">•••</div>
-            <h2 class="section-title">Түгээмэл асуултууд</h2>
-          </div>
-
-          <div class="faq-list">
-            <details>
-              <summary>Номын клубт хэрхэн элсэх вэ? <span>⌄</span></summary>
-              <p>Бүртгүүлэх хэсэгт нэр, холбоо барих мэдээллээ үлдээн бүртгүүлэх боломжтой.</p>
-            </details>
-            <details>
-              <summary>Номын үнэлгээ, сэтгэгдэл хэрхэн үлдээх вэ? <span>⌄</span></summary>
-              <p>Уншсан номынхоо дор үнэлгээ өгч, өөрийн сэтгэгдэл, шүүмжийг хуваалцана.</p>
-            </details>
-            <details>
-              <summary>Ном солилцох журам ямар вэ? <span>⌄</span></summary>
-              <p>Цэвэр, бүрэн бүтэн номоо авчирч тавиур дээрх номтой тохиролцон солилцоно.</p>
-            </details>
-            <details>
-              <summary>Өдрийн онцлох номыг хаанаас харж болох вэ? <span>⌄</span></summary>
-              <p>Нүүр хуудасны «Өдөр бүрийн номын онцлог» хэсгээс өдөр бүр шинэчлэгдэж харагдана.</p>
-            </details>
-            <details>
-              <summary>Ном захиалж, хүргэлт авах боломжтой юу? <span>⌄</span></summary>
-              <p>Хүсэлт, санал хэсэгт сонирхсон номоо бичиж холбогдон тодруулах боломжтой.</p>
-            </details>
-            <details>
-              <summary>Дэлгүүрийн ажиллах цаг хэд вэ? <span>⌄</span></summary>
-              <p>Өдөр бүр уулзалт, бүртгэлийн мэдээллийг 24 цагийн дотор эргэн холбогдож өгнө.</p>
-            </details>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Register / Contact -->
-    <section id="contact">
-      <div class="container">
-        <div class="register-box">
-          <div>
-            <div class="dots">•••</div>
-            <h2 class="section-title">Номын клубт бүртгүүлээрэй</h2>
-            <p class="section-sub" style="margin-bottom: 24px;">
-              Өөрийн уншсан номоо үнэлж, сэтгэгдэл бичиж, шинэ номтой танилцаарай.
-            </p>
-            <a href="tel:9765550123" class="btn btn-primary">📞 (976) 555-0123</a>
-            <p style="margin-top: 14px; font-size: 13px; color: var(--muted);">
-              Бид 24 цагийн дотор хариу өгнө.
-            </p>
-          </div>
-
-          <form id="registerForm">
-            <label>
-              Нэр
-              <input type="text" name="name" placeholder="Таны нэр" required />
-            </label>
-            <label>
-              Имэйл
-              <input type="email" name="email" placeholder="you@example.com" required />
-            </label>
-            <label>
-              Утас
-              <input type="tel" name="phone" placeholder="(976) 555-0123" />
-            </label>
-            <label>
-              Сонирхож буй сэдэв
-              <select name="topic">
-                <option value="">Сонгоно уу</option>
-                <option value="club">Номын клубт нэгдэх</option>
-                <option value="swap">Ном солилцох</option>
-                <option value="review">Үнэлгээ, сэтгэгдэл бичих</option>
-                <option value="recommend">Хувийн зөвлөмж авах</option>
-              </select>
-            </label>
-            <label>
-              Хүсэлт, санал
-              <textarea name="message" placeholder="Юу уншиж, юу солилцмоор байна вэ?"></textarea>
-            </label>
-            <button type="submit" class="btn btn-primary">Илгээх</button>
-            <div class="form-msg" id="formMsg"></div>
-          </form>
+    <section class="section" id="exchange">
+      <p class="eyebrow">04. ҮНЭЛГЭЭ БА СОЛИЛЦОО</p>
+      <h2>Оноо өгч, ном солилцох</h2>
+      <p class="intro compact">Уншсан номдоо од дарж оноо өг. Солилцоход бэлэн номоо тавиур дээрээс тэмдэглээд, жагсаалтаа найзууддаа илгээ.</p>
+      <div class="exchange-grid">
+        <div><h3>Миний шилдэг үнэлгээ</h3><div id="topList" class="mini-list"></div></div>
+        <div><h3>Солилцоход бэлэн</h3>
+          <input id="contactInput" placeholder="Холбоо барих (утас, Facebook, имэйл)">
+          <div id="swapList" class="mini-list"></div>
+          <button class="primary-btn" id="shareSwap">Жагсаалт хуулах</button>
         </div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <div class="container footer-wrap">
-      <div><strong>Номын Тэмдэг</strong> — Улаанбаатар хотын номын булан</div>
-      <div>Утас: (976) 555-0123</div>
-    </div>
-  </footer>
+  <footer><span class="footer-brand">Номын Тэмдэг</span><span>Уншсан хуудас бүр нэгэн шинэ ертөнц</span><small>© 2026 · Унших дуртай хүмүүст зориулав</small></footer>
 
+  <dialog id="bookDialog">
+    <form method="dialog" id="bookForm">
+      <div class="dialog-heading"><h2 id="dialogTitle">Шинэ ном нэмэх</h2><button class="close-btn" value="cancel" aria-label="Хаах">×</button></div>
+      <input type="hidden" id="editBookId">
+      <label for="bookTitle">Номын нэр *</label><input id="bookTitle" required placeholder="Номын нэр">
+      <label for="bookAuthor">Зохиолч</label><input id="bookAuthor" placeholder="Зохиолчийн нэр">
+      <label for="bookCategory">Төрөл</label><input id="bookCategory" placeholder="Жишээ нь: Монгол уран зохиол">
+      <label for="bookSummary">Юуны тухай ном вэ?</label><textarea id="bookSummary" rows="3" placeholder="Номд юу гардаг, гол сэдэв, санаа..."></textarea>
+      <label for="bookCover">Номын зураг (хавтас)</label><input id="bookCover" type="file" accept="image/*"><small id="coverHint" class="hint"></small>
+      <label for="bookPages">Хуудасны тоо</label><input id="bookPages" type="number" min="0" placeholder="0">
+      <label for="bookStatus">Төлөв</label>
+      <select id="bookStatus"><option value="want">Унших</option><option value="reading">Уншиж буй</option><option value="finished">Уншиж дууссан</option></select>
+      <label for="bookRating">Үнэлгээ (1–5)</label><select id="bookRating"><option value="0">Үнэлээгүй</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select>
+      <label for="bookReview">Миний сэтгэгдэл</label><textarea id="bookReview" rows="3" placeholder="Яагаад ийм оноо өгсөн бэ?"></textarea>
+      <label class="check"><input type="checkbox" id="bookSwap"> Энэ номоо солилцоход бэлэн</label>
+      <div class="dialog-actions"><button type="button" class="secondary-btn" id="cancelBook">Болих</button><button type="submit" class="primary-btn">Хадгалах</button></div>
+    </form>
+  </dialog>
   <script src="script.js"></script>
 </body>
 </html>
